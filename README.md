@@ -1,10 +1,12 @@
 # LLM-Based Post-ASR Error Correction for Disordered Speech
 
-Source code, LLM prompts, sampling functions, and transcript data used in the paper:
+Source code, LLM prompts, sampling functions, and transcript data used in the [ICASSP 2026 paper](https://ieeexplore.ieee.org/abstract/document/11465049):
 
 > **"LLM-Based Post-ASR Error Correction for Disordered Speech"**
-> Hangyi Wen\*, Mikiyas Assefa\*, Anas Semsayan\*, Eduardo Feo-Flushing (\*equal contribution)
-> Carnegie Mellon University, School of Computer Science
+>
+> Hangyi Wen\*, Mikiyas Assefa\*, Anas Semsayan\*, Eduardo Feo-Flushing
+>
+> Carnegie Mellon University, School of Computer Science (\*equal contribution)
 
 The paper evaluates three LLM-based strategies for post-ASR error correction on aphasic speech (APROCSA corpus):
 1. **Multi-ASR Fusion** — hypotheses from ten ASR services fused by an LLM
